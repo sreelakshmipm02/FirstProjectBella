@@ -1,144 +1,287 @@
-<%- include('../partials/header', { title: 'Bella - Signup' }) %>
-<section class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-    <div
-        class="w-full max-w-5xl bg-white dark:bg-card-dark rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-[700px] border border-gray-100 dark:border-gray-800">
-        <div class="md:w-1/2 relative hidden md:block group">
-            <img alt="Sign Up Visual"
-                class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhZZtH0q636bJJ7nHajiLQCyoBSoVZxQjLYZZPwoEHPAJBT0li9YfJDjcEu_3JxTsfWOx7kmRVhcMFIbgP9OJSXxfUBHPDuI1b1OEr0AUugqZhDMEywIRfkT43s-fFqxJrYwgdCReEAdXToIoR9erpXF_cKpo_mGnbWqfazWd0DxP1T10_iahjR1Yc3SbVhd7u_3xW6uJ7y_Zk_28wBP7THOVn4Hsl--Poto1TRgutKiPwSMwb6FCZgCZ3HufzfyxjUf9vjbUWbg" />
-            <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-primary/20 mix-blend-multiply"></div>
-            <div class="absolute bottom-0 left-0 p-12 text-white z-10">
-                <h3 class="font-display text-4xl font-bold mb-4 leading-tight">Unlock Your <br /> Inner Beauty</h3>
-                <p class="text-white/90 text-lg font-light leading-relaxed">Create an account to receive
-                    personalized recommendations, early access to sales, and beauty tips.</p>
-            </div>
-        </div>
+<%- include('../partials/header', { title: 'Bella Beauty' }) %>
+    <section class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
         <div
-            class="w-full md:w-1/2 p-8 md:p-12 lg:p-12 flex flex-col justify-center relative bg-white dark:bg-card-dark">
-            <div class="text-center md:text-left mb-6">
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2">Create
-                    Account</h2>
-                <p class="text-gray-500 dark:text-gray-400">Join us for a personalized shopping experience.</p>
+            class="w-full max-w-5xl bg-white dark:bg-card-dark rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-[700px] border border-gray-100 dark:border-gray-800">
+            <div class="md:w-1/2 relative hidden md:block group">
+                <img alt="Sign Up Visual"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhZZtH0q636bJJ7nHajiLQCyoBSoVZxQjLYZZPwoEHPAJBT0li9YfJDjcEu_3JxTsfWOx7kmRVhcMFIbgP9OJSXxfUBHPDuI1b1OEr0AUugqZhDMEywIRfkT43s-fFqxJrYwgdCReEAdXToIoR9erpXF_cKpo_mGnbWqfazWd0DxP1T10_iahjR1Yc3SbVhd7u_3xW6uJ7y_Zk_28wBP7THOVn4Hsl--Poto1TRgutKiPwSMwb6FCZgCZ3HufzfyxjUf9vjbUWbg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-primary/20 mix-blend-multiply"></div>
+                <div class="absolute bottom-0 left-0 p-12 text-white z-10">
+                    <h3 class="font-display text-4xl font-bold mb-4 leading-tight">Unlock Your <br /> Inner Beauty</h3>
+                    <p class="text-white/90 text-lg font-light leading-relaxed">Create an account to receive
+                        personalized recommendations, early access to sales, and beauty tips.</p>
+                </div>
             </div>
-            <form class="space-y-4">
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <div class="w-full">
-                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
-                            for="first-name">First Name</label>
-                        <div class="relative group">
-                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                                <span
-                                    class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">person</span>
-                            </div>
-                            <input
-                                class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                                id="first-name" placeholder="Jane" type="text" />
-                        </div>
-                    </div>
-                    <div class="w-full">
-                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
-                            for="last-name">Last Name</label>
-                        <div class="relative group">
-                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                                <span
-                                    class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">person</span>
-                            </div>
-                            <input
-                                class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                                id="last-name" placeholder="Doe" type="text" />
-                        </div>
-                    </div>
+            <div
+                class="w-full md:w-1/2 p-8 md:p-12 lg:p-12 flex flex-col justify-center relative bg-white dark:bg-card-dark">
+                <div class="text-center md:text-left mb-6">
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2">Create
+                        Account</h2>
+                    <p class="text-gray-500 dark:text-gray-400">Join us for a personalized shopping experience.</p>
                 </div>
-                <div>
-                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5" for="email">Email
-                        Address</label>
-                    <div class="relative group">
-                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                            <span
-                                class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">mail</span>
-                        </div>
-                        <input
-                            class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                            id="email" placeholder="jane@example.com" type="email" />
+
+                <% if (error) { %>
+                    <div class="mb-4 bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded-lg">
+                        <strong>Error:</strong>
+                        <%= error %>
                     </div>
-                </div>
-                <div>
-                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5" for="mobile">Mobile
-                        Number</label>
-                    <div class="relative group">
-                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                            <span
-                                class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">smartphone</span>
-                        </div>
-                        <input
-                            class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                            id="mobile" placeholder="+1 (555) 000-0000" type="tel" />
-                    </div>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <div class="w-full">
-                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
-                            for="password">Password</label>
-                        <div class="relative group">
-                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                                <span
-                                    class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">lock</span>
+                    <% } %>
+
+
+                        <form id="signupForm" method="POST" action="/signup" class="space-y-6">
+
+                            <!-- First & Last Name -->
+                            <div class="flex flex-col sm:flex-row gap-4">
+
+                                <!-- First Name -->
+                                <div class="w-full">
+                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                        First Name
+                                    </label>
+
+                                    <div class="relative h-[52px]">
+                                        <span
+                                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                            person
+                                        </span>
+
+                                        <input id="first-name" name="firstName" type="text" placeholder="Jane"
+                                            class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                    </div>
+
+                                    <p id="firstNameError" class="error-text text-red-500 text-sm mt-1 min-h-[20px]">
+                                    </p>
+                                </div>
+
+                                <!-- Last Name -->
+                                <div class="w-full">
+                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                        Last Name
+                                    </label>
+
+                                    <div class="relative h-[52px]">
+                                        <span
+                                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                            person
+                                        </span>
+
+                                        <input id="last-name" name="lastName" type="text" placeholder="Doe"
+                                            class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                    </div>
+
+                                    <p id="lastNameError" class="error-text text-red-500 text-sm mt-1 min-h-[20px]"></p>
+                                </div>
                             </div>
-                            <input
-                                class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                                id="password" placeholder="••••••••" type="password" />
-                        </div>
-                    </div>
-                    <div class="w-full">
-                        <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
-                            for="confirm-password">Confirm Password</label>
-                        <div class="relative group">
-                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                                <span
-                                    class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">lock_reset</span>
+
+                            <!-- Email -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    Email Address
+                                </label>
+
+                                <div class="relative h-[52px]">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                        mail
+                                    </span>
+
+                                    <input id="email" name="email" type="email" placeholder="jane@example.com"
+                                        class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                </div>
+
+                                <p id="emailError" class="error-text text-red-500 text-sm mt-1 min-h-[20px]"></p>
                             </div>
-                            <input
-                                class="block w-full pl-9 pr-3 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                                id="confirm-password" placeholder="••••••••" type="password" />
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5" for="referral">
-                        Referral Code <span class="text-gray-400 font-normal ml-1">(Optional)</span>
-                    </label>
-                    <div class="relative group">
-                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                            <span
-                                class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">confirmation_number</span>
-                        </div>
-                        <input
-                            class="block w-full pl-9 pr-24 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                            id="referral" placeholder="ENTERCODE20" type="text" />
-                        <div class="absolute inset-y-0 right-0 flex items-center pr-2">
-                            <button
-                                class="bg-primary/10 hover:bg-primary text-primary hover:text-white px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all"
-                                type="button">
-                                Verify
+
+                            <!-- Mobile -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    Mobile Number
+                                </label>
+
+                                <div class="relative h-[52px]">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                        smartphone
+                                    </span>
+
+                                    <input id="mobile" name="phone" type="tel" placeholder="9876543210"
+                                        class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                </div>
+
+                                <p id="mobileError" class="error-text text-red-500 text-sm mt-1 min-h-[20px]"></p>
+                            </div>
+
+                            <!-- Password & Confirm Password -->
+                            <div class="flex flex-col sm:flex-row gap-4">
+
+                                <!-- Password -->
+                                <div class="w-full">
+                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                        Password
+                                    </label>
+
+                                    <div class="relative h-[52px]">
+                                        <span
+                                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                            lock
+                                        </span>
+
+                                        <input id="password" name="password" type="password" placeholder="••••••••"
+                                            class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                    </div>
+
+                                    <p id="passwordError" class="error-text text-red-500 text-sm mt-1 min-h-[20px]"></p>
+                                </div>
+
+                                <!-- Confirm Password -->
+                                <div class="w-full">
+                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                        Confirm Password
+                                    </label>
+
+                                    <div class="relative h-[52px]">
+                                        <span
+                                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xl">
+                                            lock_reset
+                                        </span>
+
+                                        <input id="confirm-password" name="confirmPassword" type="password"
+                                            placeholder="••••••••"
+                                            class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
+                                    </div>
+
+                                    <p id="confirmPasswordError"
+                                        class="error-text text-red-500 text-sm mt-1 min-h-[20px]"></p>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
+                                    for="referral">
+                                    Referral Code <span class="text-gray-400 font-normal ml-1">(Optional)</span>
+                                </label>
+                                <div class="relative group">
+                                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                        <span
+                                            class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-xl">confirmation_number</span>
+                                    </div>
+                                    <input
+                                        class="block w-full pl-9 pr-24 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
+                                        id="referral" placeholder="ENTERCODE20" type="text" />
+                                    <div class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                        <button
+                                            class="bg-primary/10 hover:bg-primary text-primary hover:text-white px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all"
+                                            type="button">
+                                            Verify
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Submit Button -->
+                            <button type="submit"
+                                class="w-full bg-primary hover:bg-pink-700 text-white py-3.5 rounded-xl font-bold transition-all shadow-lg shadow-pink-500/30 hover:shadow-pink-500/40 flex items-center justify-center gap-2 group active:scale-[0.98]">
+                                Sign Up
+                                <span
+                                    class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">
+                                    arrow_forward
+                                </span>
                             </button>
+
+
+                        </form>
+
+                        <div class="mt-8 text-center">
+                            <p class="text-sm text-gray-500 dark:text-gray-400">
+                                Already have an account? <a
+                                    class="font-bold text-primary hover:text-pink-700 transition" href="#">Login</a>
+                            </p>
                         </div>
-                    </div>
-                </div>
-                <button
-                    class="w-full bg-primary hover:bg-pink-700 text-white py-3.5 mt-2 rounded-xl font-bold transition-all shadow-lg shadow-pink-500/30 hover:shadow-pink-500/40 flex items-center justify-center gap-2 group active:scale-[0.98]"
-                    type="button">
-                    Sign Up
-                    <span
-                        class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </button>
-            </form>
-            <div class="mt-8 text-center">
-                <p class="text-sm text-gray-500 dark:text-gray-400">
-                    Already have an account? <a class="font-bold text-primary hover:text-pink-700 transition"
-                        href="#">Login</a>
-                </p>
             </div>
         </div>
-    </div>
-</section>
-<%- include('../partials/footer') %>
+    </section>
+
+    <script>
+        const form = document.getElementById("signupForm");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            // Get values
+            const firstName = document.getElementById("first-name").value.trim();
+            const lastName = document.getElementById("last-name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const mobile = document.getElementById("mobile").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirm-password").value;
+
+            let isValid = true;
+
+            // Clear old errors
+            clearErrors();
+
+            // First name validation
+            if (firstName === "") {
+                showError("firstNameError", "First name is required");
+                isValid = false;
+            }
+
+            // Last name validation
+            if (lastName === "") {
+                showError("lastNameError", "Last name is required");
+                isValid = false;
+            }
+
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showError("emailError", "Enter a valid email address");
+                isValid = false;
+            }
+
+            // Mobile validation (Indian format)
+            const mobileRegex = /^[6-9]\d{9}$/;
+            if (!mobileRegex.test(mobile)) {
+                showError("mobileError", "Enter a valid 10-digit mobile number");
+                isValid = false;
+            }
+
+            // Strong password validation
+            const strongPasswordRegex =
+                /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+
+            if (!strongPasswordRegex.test(password)) {
+                showError(
+                    "passwordError",
+                    "Password must be at least 8 characters and include uppercase, lowercase, number and special character"
+                );
+                isValid = false;
+            }
+
+            // Password match validation
+            if (password !== confirmPassword) {
+                showError("confirmPasswordError", "Passwords do not match");
+                isValid = false;
+            }
+
+            // If all valid → submit form
+            if (isValid) {
+                form.submit();
+            }
+        });
+
+        function showError(id, message) {
+            const el = document.getElementById(id);
+            el.textContent = message;
+        }
+
+        function clearErrors() {
+            const errors = document.querySelectorAll(".error-text");
+            errors.forEach(err => {
+                err.textContent = "";
+            });
+        }
+
+    </script>
+    <%- include('../partials/footer') %>
