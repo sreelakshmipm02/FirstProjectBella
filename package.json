@@ -2,9 +2,11 @@
   "name": "firstprojectbella",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "type" : "module",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" : "nodemon server.js"
   },
   "repository": {
     "type": "git",
@@ -29,6 +31,7 @@
     "mongoose": "^9.1.4",
     "multer": "^2.0.2",
     "nodemailer": "^7.0.12",
+    "nodemon": "^3.1.11",
     "otp-generator": "^4.0.1",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0"
