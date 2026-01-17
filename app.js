@@ -4,9 +4,9 @@ import session from "express-session";
 import MongoStore from "connect-mongo";
 import dotenv from "dotenv";
 import { fileURLToPath } from "url";
-
 import connectDB from "./config/db.js";
 
+import userRoutes from "./routes/userRoutes.js";
 // Load env
 dotenv.config();
 
@@ -47,6 +47,8 @@ app.use(
   })
 );
 
+//routes
+app.use("/",userRoutes);
 // 404 handler
 app.use((req, res) => {
   res.status(404).send("Page Not Found");
