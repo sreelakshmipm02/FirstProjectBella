@@ -29,16 +29,16 @@
                     <% } %>
 
 
-                        <form id="signupForm" method="POST" action="/signup" class="space-y-6">
+                        <form id="signupForm" class="space-y-6">
 
                             <!-- First & Last Name -->
                             <div class="flex flex-col sm:flex-row gap-4">
 
                                 <!-- First Name -->
                                 <div class="w-full">
-                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                         First Name
-                                    </label>
+                                    </label> -->
 
                                     <div class="relative h-[52px]">
                                         <span
@@ -46,7 +46,7 @@
                                             person
                                         </span>
 
-                                        <input id="first-name" name="firstName" type="text" placeholder="Jane"
+                                        <input id="first-name" name="firstName" type="text" placeholder="First Name"
                                             class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                     </div>
 
@@ -56,9 +56,9 @@
 
                                 <!-- Last Name -->
                                 <div class="w-full">
-                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                         Last Name
-                                    </label>
+                                    </label> -->
 
                                     <div class="relative h-[52px]">
                                         <span
@@ -66,7 +66,7 @@
                                             person
                                         </span>
 
-                                        <input id="last-name" name="lastName" type="text" placeholder="Doe"
+                                        <input id="last-name" name="lastName" type="text" placeholder="Second Name"
                                             class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                     </div>
 
@@ -76,9 +76,9 @@
 
                             <!-- Email -->
                             <div>
-                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                     Email Address
-                                </label>
+                                </label> -->
 
                                 <div class="relative h-[52px]">
                                     <span
@@ -86,7 +86,7 @@
                                         mail
                                     </span>
 
-                                    <input id="email" name="email" type="email" placeholder="jane@example.com"
+                                    <input id="email" name="email" type="email" placeholder="Email Address"
                                         class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                 </div>
 
@@ -95,9 +95,9 @@
 
                             <!-- Mobile -->
                             <div>
-                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                     Mobile Number
-                                </label>
+                                </label> -->
 
                                 <div class="relative h-[52px]">
                                     <span
@@ -105,7 +105,7 @@
                                         smartphone
                                     </span>
 
-                                    <input id="mobile" name="phone" type="tel" placeholder="9876543210"
+                                    <input id="mobile" name="phone" type="tel" placeholder="Mobile Number"
                                         class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                 </div>
 
@@ -117,9 +117,9 @@
 
                                 <!-- Password -->
                                 <div class="w-full">
-                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                         Password
-                                    </label>
+                                    </label> -->
 
                                     <div class="relative h-[52px]">
                                         <span
@@ -127,7 +127,7 @@
                                             lock
                                         </span>
 
-                                        <input id="password" name="password" type="password" placeholder="••••••••"
+                                        <input id="password" name="password" type="password" placeholder="Password"
                                             class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                     </div>
 
@@ -136,9 +136,9 @@
 
                                 <!-- Confirm Password -->
                                 <div class="w-full">
-                                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+                                    <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
                                         Confirm Password
-                                    </label>
+                                    </label> -->
 
                                     <div class="relative h-[52px]">
                                         <span
@@ -147,7 +147,7 @@
                                         </span>
 
                                         <input id="confirm-password" name="confirmPassword" type="password"
-                                            placeholder="••••••••"
+                                            placeholder="Confirm Password"
                                             class="w-full h-full pl-10 pr-3 border border-gray-200 dark:border-gray-700 rounded-xl bg-gray-50 dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 focus:border-primary transition" />
                                     </div>
 
@@ -156,10 +156,10 @@
                                 </div>
                             </div>
                             <div>
-                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
+                                <!-- <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
                                     for="referral">
                                     Referral Code <span class="text-gray-400 font-normal ml-1">(Optional)</span>
-                                </label>
+                                </label> -->
                                 <div class="relative group">
                                     <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                         <span
@@ -167,7 +167,7 @@
                                     </div>
                                     <input
                                         class="block w-full pl-9 pr-24 py-2.5 border border-gray-200 dark:border-gray-700 rounded-xl leading-5 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition duration-200 ease-in-out"
-                                        id="referral" placeholder="ENTERCODE20" type="text" />
+                                        id="referral" placeholder="Referral Code" type="text" />
                                     <div class="absolute inset-y-0 right-0 flex items-center pr-2">
                                         <button
                                             class="bg-primary/10 hover:bg-primary text-primary hover:text-white px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all"
@@ -195,93 +195,135 @@
                         <div class="mt-8 text-center">
                             <p class="text-sm text-gray-500 dark:text-gray-400">
                                 Already have an account? <a
-                                    class="font-bold text-primary hover:text-pink-700 transition" href="#">Login</a>
+                                    class="font-bold text-primary hover:text-pink-700 transition" href="/login">Login</a>
                             </p>
                         </div>
             </div>
         </div>
     </section>
+    <!-- OTP Verification Popup -->
+    <div id="otpPopup"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
 
-    <script>
-        const form = document.getElementById("signupForm");
+        <div class="relative w-full max-w-md bg-white dark:bg-card-dark rounded-3xl shadow-2xl p-8 text-center">
 
-        form.addEventListener("submit", function (e) {
-            e.preventDefault();
+            <!-- Close Button -->
+            <button onclick="closeOtpPopup()"
+                class="absolute top-6 right-6 text-gray-400 hover:text-gray-600 dark:hover:text-white transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
 
-            // Get values
-            const firstName = document.getElementById("first-name").value.trim();
-            const lastName = document.getElementById("last-name").value.trim();
-            const email = document.getElementById("email").value.trim();
-            const mobile = document.getElementById("mobile").value.trim();
-            const password = document.getElementById("password").value;
-            const confirmPassword = document.getElementById("confirm-password").value;
+            <!-- Icon -->
+            <div class="mb-6">
+                <div
+                    class="w-16 h-16 bg-secondary dark:bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="material-symbols-outlined text-primary text-3xl">mark_email_read</span>
+                </div>
 
-            let isValid = true;
+                <h2 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2">
+                    Verify Email
+                </h2>
 
-            // Clear old errors
-            clearErrors();
+                <p class="text-gray-500 dark:text-gray-400 text-sm">
+                    We've sent a 4-digit verification code to your email
+                </p>
+            </div>
 
-            // First name validation
-            if (firstName === "") {
-                showError("firstNameError", "First name is required");
-                isValid = false;
-            }
+            <!-- OTP Inputs -->
+            <div class="flex justify-center gap-4 mb-8">
+                <input maxlength="1"
+                    class="otp-input w-14 h-14 text-center text-2xl font-bold border-2 border-gray-200 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/30 outline-none" />
 
-            // Last name validation
-            if (lastName === "") {
-                showError("lastNameError", "Last name is required");
-                isValid = false;
-            }
+                <input maxlength="1"
+                    class="otp-input w-14 h-14 text-center text-2xl font-bold border-2 border-gray-200 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/30 outline-none" />
 
-            // Email validation
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            if (!emailRegex.test(email)) {
-                showError("emailError", "Enter a valid email address");
-                isValid = false;
-            }
+                <input maxlength="1"
+                    class="otp-input w-14 h-14 text-center text-2xl font-bold border-2 border-gray-200 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/30 outline-none" />
 
-            // Mobile validation (Indian format)
-            const mobileRegex = /^[6-9]\d{9}$/;
-            if (!mobileRegex.test(mobile)) {
-                showError("mobileError", "Enter a valid 10-digit mobile number");
-                isValid = false;
-            }
+                <input maxlength="1"
+                    class="otp-input w-14 h-14 text-center text-2xl font-bold border-2 border-gray-200 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/30 outline-none" />
+            </div>
+            <!-- Timer -->
+            <p id="otpTimer" class="text-sm text-gray-500 mb-4">
+                OTP expires in <span class="font-bold">60</span> seconds
+            </p>
 
-            // Strong password validation
-            const strongPasswordRegex =
-                /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+            <!-- Timeout Message -->
+            <p id="otpTimeoutMsg" class="text-red-500 text-sm mb-4 hidden">
+                OTP expired. Please resend OTP.
+            </p>
 
-            if (!strongPasswordRegex.test(password)) {
-                showError(
-                    "passwordError",
-                    "Password must be at least 8 characters and include uppercase, lowercase, number and special character"
-                );
-                isValid = false;
-            }
 
-            // Password match validation
-            if (password !== confirmPassword) {
-                showError("confirmPasswordError", "Passwords do not match");
-                isValid = false;
-            }
 
-            // If all valid → submit form
-            if (isValid) {
-                form.submit();
-            }
-        });
+            <!-- Error -->
+            <p id="otpError" class="text-red-500 text-sm mb-4 hidden"></p>
 
-        function showError(id, message) {
-            const el = document.getElementById(id);
-            el.textContent = message;
-        }
+            <!-- Verify Button -->
+            <button id="verifyBtn" onclick="verifyOtp()"
+                class="w-full bg-primary hover:bg-pink-700 text-white py-4 rounded-xl font-bold transition-all shadow-lg shadow-pink-500/30 hover:shadow-pink-500/40 mb-6">
+                Verify
+            </button>
 
-        function clearErrors() {
-            const errors = document.querySelectorAll(".error-text");
-            errors.forEach(err => {
-                err.textContent = "";
-            });
-        }
+            <!-- Resend -->
+            <div class="flex flex-col gap-2">
+                <p class="text-sm text-gray-500 dark:text-gray-400">Didn't receive the code?</p>
+                <button id="resendOtpBtn" onclick="resendOtp()" class="text-primary font-bold hover:underline hidden">
+                    Resend OTP
+                </button>
 
-    </script>
+            </div>
+
+        </div>
+    </div>
+    <!-- Loading Spinner Popup -->
+    <div id="loadingPopup"
+        class="fixed inset-0 z-[150] hidden items-center justify-center bg-black/40 backdrop-blur-sm">
+
+        <div class="bg-white dark:bg-card-dark rounded-2xl shadow-xl p-8 flex flex-col items-center gap-4">
+
+            <!-- Spinner -->
+            <div class="w-14 h-14 border-4 border-pink-200 border-t-primary rounded-full animate-spin"></div>
+
+            <p class="text-gray-600 dark:text-gray-300 font-medium">
+                Sending OTP...
+            </p>
+
+        </div>
+    </div>
+
+
+    <!-- Signup Success Popup -->
+    <div id="successPopup"
+        class="fixed inset-0 z-[200] hidden items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
+
+        <div class="relative w-full max-w-md bg-white dark:bg-card-dark rounded-3xl shadow-2xl p-8 text-center">
+
+            <!-- Icon -->
+            <div class="mb-6">
+                <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="material-symbols-outlined text-green-600 text-4xl">check_circle</span>
+                </div>
+
+                <h2 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2">
+                    Account Created!
+                </h2>
+
+                <p class="text-gray-500 dark:text-gray-400 text-sm">
+                    Your account has been successfully created.
+                </p>
+            </div>
+
+            <!-- Login Button -->
+            <button onclick="goToLogin()"
+                class="w-full bg-primary hover:bg-pink-700 text-white py-4 rounded-xl font-bold transition-all shadow-lg shadow-pink-500/30 hover:shadow-pink-500/40">
+                Login to Account →
+            </button>
+
+        </div>
+    </div>
+
+    <script src="/js/validation.js"></script>
+    <script src="/js/otp.js"></script>
+    <script src="/js/signup.js"></script>
+
     <%- include('../partials/footer') %>

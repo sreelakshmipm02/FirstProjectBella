@@ -40,7 +40,8 @@ const userSchema = new mongoose.Schema(
 
     referralCode: {
       type: String,
-      unique: true
+      unique: true,
+      sparse : true
     },
 
     oauthProvider: {
@@ -59,8 +60,8 @@ const userSchema = new mongoose.Schema(
 
     status: {
       type: String,
-      enum: ["active", "pending", "suspended"],
-      default: "pending"
+      enum: ["active", "suspended"],
+      default : "active"
     }
   },
   {

@@ -1,7 +1,26 @@
+/* user-signup page */
 .material-symbols-outlined {
-  font-variation-settings: 
+  font-variation-settings:
     'FILL' 0,
     'wght' 400,
     'GRAD' 0,
     'opsz' 24;
 }
+
+/* user email verification via otp page */
+  .otp-input {
+    width: 3.5rem;
+    height: 3.5rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 2px solid #e5e7eb;
+    border-radius: 0.75rem;
+    background: #f9fafb;
+    outline: none;
+  }
+
+  .otp-input:focus {
+    border-color: #E91E63;
+    box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.15);
+  }
