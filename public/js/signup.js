@@ -60,14 +60,15 @@ async function verifyOtp() {
     const data = await res.json();
 
     if (data.success) {
-        
+        document.getElementById("otpError").classList.add("hidden");
         closeOtpPopup();
         openSuccessPopup();
-    } else {
+    }
+    else {
         const errorBox = document.getElementById("otpError");
         errorBox.innerText = "Invalid OTP. Please try again.";
         errorBox.classList.remove("hidden");
 
-        clearOtpInputs(); 
+        clearOtpInputs();
     }
 }
