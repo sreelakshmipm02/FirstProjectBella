@@ -1,14 +1,14 @@
 import express from "express";
 import path from "path";
 import session from "express-session";
+import passport from "passport";
+import configurePassport from "./config/passport.js";
 import MongoStore from "connect-mongo";
-import dotenv from "dotenv";
 import { fileURLToPath } from "url";
 import connectDB from "./config/db.js";
-
 import userRoutes from "./routes/userRoutes.js";
-// Load env
-dotenv.config();
+
+
 
 // Fix __dirname in ES module
 const __filename = fileURLToPath(import.meta.url);
@@ -46,6 +46,11 @@ app.use(
     }
   })
 );
+
+//passport
+configurePassport();
+app.use(passport.initialize());
+app.use(passport.session());
 
 //routes
 app.use("/",userRoutes);

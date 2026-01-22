@@ -10,7 +10,6 @@ const userSchema = new mongoose.Schema(
 
     lastName: {
       type: String,
-      required: true,
       trim: true
     },
 
@@ -30,7 +29,7 @@ const userSchema = new mongoose.Schema(
 
     phone: {
       type: String,
-      required: true
+      default: null
     },
 
     profileImage: {
@@ -41,18 +40,15 @@ const userSchema = new mongoose.Schema(
     referralCode: {
       type: String,
       unique: true,
-      sparse : true
+      sparse: true
     },
 
-    oauthProvider: {
-      type: String,   
-      default: null
-    },
-
-    oauthId: {
+    googleId: {
       type: String,
-      default: null
+      unique: true,
+      sparse: true
     },
+
 
     password: {
       type: String
@@ -61,11 +57,17 @@ const userSchema = new mongoose.Schema(
     status: {
       type: String,
       enum: ["active", "suspended"],
-      default : "active"
+      default: "active"
+    },
+    authProvider: {
+      type: String,
+      enum: ["local", "google"],
+      default: "local"
     }
+
   },
   {
-    timestamps: true   
+    timestamps: true
   }
 );
 
