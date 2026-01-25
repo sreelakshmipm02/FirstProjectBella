@@ -1,0 +1,160 @@
+<%- include('../partials/home-header', { title: 'Bella Beauty' }) %>
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row gap-12">
+            <aside class="w-full lg:w-72 space-y-8">
+                <div
+                    class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-pink-50 dark:border-slate-700/50">
+                    <div class="flex items-center gap-4 mb-10">
+                        <div
+                            class="w-16 h-16 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-primary text-xl font-semibold">
+                            <%= (user.firstName?.charAt(0) || '' ) + (user.lastName?.charAt(0) ||
+                                user.firstName?.charAt(1)) %>
+
+
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg">
+                                <%= user.firstName %>
+                            </h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">
+                                <%= user.email %>
+                            </p>
+                        </div>
+                    </div>
+                    <nav class="space-y-2">
+                        <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#" data-target="account">
+
+                            <span class="material-symbols-outlined">account_circle</span>
+                            <span>Account Overview</span>
+                        </a>
+                        <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#" data-target="orders">
+
+                            <span class="material-symbols-outlined">local_shipping</span>
+                            <span>My Orders</span>
+                        </a>
+                        <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#" data-target="address">
+
+                            <span class="material-symbols-outlined">location_on</span>
+                            <span>Manage Address</span>
+                        </a>
+                        <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#" data-target="wallet">
+
+                            <span class="material-symbols-outlined">account_balance_wallet</span>
+                            <span>Wallet</span>
+                        </a>
+                        <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#"
+                            data-target="password">
+
+                            <span class="material-symbols-outlined">lock</span>
+                            <span>Manage Password</span>
+                        </a>
+                        <div class="pt-6 mt-6 border-t border-slate-100 dark:border-slate-700">
+                            <a class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl" href="#"
+                                data-target="logout">
+
+                                <span class="material-symbols-outlined">logout</span>
+                                <span>Sign Out</span>
+                            </a>
+                        </div>
+                    </nav>
+                </div>
+            </aside>
+            <div class="tab-content flex-1 space-y-1" id="account">
+                <header class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                    <div>
+                        <h1 class="font-display text-3xl font-bold mb-1">My Account</h1>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">
+                            Welcome back, <%= user.firstName %>!
+                        </p>
+                    </div>
+                    <a class="nav-link hover:bg-primary/90 text-black px-6 py-2 rounded-full text-xs font-semibold shadow-md flex items-center gap-1"
+                        href="#" data-target="edit-profile">
+                        <span class="material-symbols-outlined text-sm">edit</span>
+                        Edit
+                    </a>
+                </header>
+
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-xl border border-pink-50 dark:border-slate-700/50 overflow-hidden">
+
+                    <div class="p-5 md:p-6 flex items-center gap-4 border-b border-slate-100 dark:border-slate-700/50">
+                        <div
+                            class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center text-primary text-xl font-semibold">
+                            <%= (user.firstName?.charAt(0) || '' ) + (user.lastName?.charAt(0) ||
+                                user.firstName?.charAt(1)) %>
+
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Profile Picture</h4>
+                        </div>
+                    </div>
+
+                    <div class="divide-y divide-slate-100 dark:divide-slate-700/50">
+                        <div class="p-5 md:p-6">
+                            <p class="text-[10px] uppercase tracking-widest font-bold text-slate-400">Username</p>
+                            <p class="font-medium">
+                                <%= user.userName %>
+                            </p>
+                        </div>
+
+                        <div class="p-5 md:p-6">
+                            <p class="text-[10px] uppercase tracking-widest font-bold text-slate-400">Email</p>
+                            <p class="font-medium">
+                                <%= user.email %>
+                            </p>
+                        </div>
+
+                        <div class="p-5 md:p-6">
+                            <p class="text-[10px] uppercase tracking-widest font-bold text-slate-400">Mobile</p>
+                            <p class="font-medium">
+                                <%= user.phone %>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content hidden" id="orders">
+                <h2 class="text-xl font-semibold">My Orders</h2>
+                <p class="text-slate-500 mt-2">You have no orders yet.</p>
+            </div>
+            <div class="tab-content hidden" id="address">
+                <h2 class="text-xl font-semibold">Manage Address</h2>
+                <p class="text-slate-500 mt-2">No address added.</p>
+            </div>
+            <div class="tab-content hidden" id="wallet">
+                <h2 class="text-xl font-semibold">Wallet</h2>
+                <p class="text-slate-500 mt-2">Wallet balance: ₹0</p>
+            </div>
+            <div class="tab-content hidden" id="password">
+                <h2 class="text-xl font-semibold">Change Password</h2>
+                <p class="text-slate-500 mt-2">Password update coming soon.</p>
+            </div>
+            
+
+
+        </div>
+    </main>
+    <section class="border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 py-16 mt-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div class="flex flex-col items-center space-y-3">
+                <span class="material-symbols-outlined text-slate-400 text-4xl">verified_user</span>
+                <h4 class="font-display font-semibold text-lg">Secure SSL Checkout</h4>
+                <p class="text-sm text-slate-500">Your payments are safe and encrypted.</p>
+            </div>
+            <div class="flex flex-col items-center space-y-3">
+                <span class="material-symbols-outlined text-slate-400 text-4xl">workspace_premium</span>
+                <h4 class="font-display font-semibold text-lg">100% Authentic Products</h4>
+                <p class="text-sm text-slate-500">We guarantee only genuine items from top brands.</p>
+            </div>
+            <div class="flex flex-col items-center space-y-3">
+                <span class="material-symbols-outlined text-slate-400 text-4xl">local_shipping</span>
+                <h4 class="font-display font-semibold text-lg">Fast Delivery</h4>
+                <p class="text-sm text-slate-500">Quick and reliable delivery to your doorstep.</p>
+            </div>
+        </div>
+    </section>
+    <script src="/js/profileSideNav.js"></script>
+    <script src="/js/editUser.js"></script>
+    <script src="/js/validation.js"></script>
+
+    <%- include('../partials/home-footer') %>

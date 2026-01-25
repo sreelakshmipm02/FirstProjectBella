@@ -1,8 +1,17 @@
 import express from "express";
 import passport from "passport";
 
-import { signupPage, sendSignupOtp, verifySignupOtp } from "../controllers/usercontroller.js";
-import { loginPage, loginSubmit } from "../controllers/usercontroller.js";
+import {
+    signupPage,
+    sendSignupOtp,
+    verifySignupOtp,
+    loginPage,
+    loginSubmit,
+    homePage,
+    userProfile
+} from "../controllers/usercontroller.js";
+import { isLoggedIn } from "../middlewares/authMiddleware.js";
+
 
 const router = express.Router();
 //signup
@@ -20,13 +29,20 @@ router.get("/auth/google",
 );
 
 // Google callback
-router.get("/auth/google/callback",
-    passport.authenticate("google", {
-        successRedirect: "/",
-        failureRedirect: "/login"
-    })
+router.get(
+    "/auth/google/callback",
+    passport.authenticate("google", { failureRedirect: "/login" }),
+    (req, res) => {
+        req.session.userId = req.user._id;
+        res.redirect("/");
+    }
 );
 
+//home page
+router.get("/", homePage);
+
+// account
+router.get("/account", isLoggedIn, userProfile);
 
 
 export default router;

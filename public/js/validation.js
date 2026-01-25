@@ -1,3 +1,4 @@
+//signup validation
 function validateSignupForm() {
     const firstName = document.getElementById("first-name").value.trim();
     const lastName = document.getElementById("last-name").value.trim();
@@ -42,6 +43,8 @@ function validateSignupForm() {
     }
 
     return isValid;
+
+
 }
 
 function showError(id, message) {
@@ -51,3 +54,4 @@ function showError(id, message) {
 function clearErrors() {
     document.querySelectorAll(".error-text").forEach(err => err.textContent = "");
 }
+

@@ -49,7 +49,7 @@ export const loginUser = async (identifier, password) => {
   const user = await User.findOne({
     $or: [
       { email: identifier },
-      { userName: identifier }   
+      { userName: identifier }
     ]
   });
 
@@ -62,6 +62,5 @@ export const loginUser = async (identifier, password) => {
   if (!isMatch) {
     throw new Error("Invalid password");
   }
-
   return user;
 };

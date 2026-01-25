@@ -1,5 +1,10 @@
-import { createUser,loginUser } from "../services/userServices.js";
+import {
+  createUser,
+  loginUser
+} from "../services/userServices.js";
 import { sendSignupOtpService, verifySignupOtpService } from "../services/otpServices.js";
+import User from "../models/user.js";
+
 
 
 // get signup page
@@ -27,7 +32,7 @@ export const verifySignupOtp = async (req, res) => {
 
     await createUser(userData);
 
-    
+
 
     res.json({ success: true });
 
@@ -47,11 +52,23 @@ export const loginSubmit = async (req, res) => {
   try {
     const { identifier, password } = req.body;
 
-    await loginUser(identifier, password);
-
+    const user = await loginUser(identifier, password);
+    req.session.userId = user._id;
     res.redirect("/");
+
 
   } catch (error) {
     res.render("user/login", { error: error.message });
   }
 };
+
+//home page
+export const homePage = (req, res) => {
+  res.render("user/home", { title: "Bella Beauty" });
+};
+// profile page
+export const userProfile = async (req, res) => {
+  const user = await User.findById(req.session.userId).lean();
+  res.render("user/userProfile", { user });
+};
+

@@ -64,7 +64,6 @@ const userSchema = new mongoose.Schema(
       enum: ["local", "google"],
       default: "local"
     }
-
   },
   {
     timestamps: true
