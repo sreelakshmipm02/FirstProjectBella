@@ -51,7 +51,8 @@ const userSchema = new mongoose.Schema(
 
 
     password: {
-      type: String
+      type: String,
+      default: null
     },
 
     status: {
@@ -59,11 +60,11 @@ const userSchema = new mongoose.Schema(
       enum: ["active", "suspended"],
       default: "active"
     },
-    authProvider: {
-      type: String,
-      enum: ["local", "google"],
-      default: "local"
+    authProviders: {
+      google: { type: Boolean, default: false },
+      local: { type: Boolean, default: false }
     }
+
   },
   {
     timestamps: true

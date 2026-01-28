@@ -26,13 +26,18 @@ export const createUser = async (userData) => {
   const hashedPassword = await bcrypt.hash(password, 10);
 
   const user = new User({
-    firstName,
-    lastName,
-    userName,
-    email,
-    phone,
-    password: hashedPassword
-  });
+  firstName,
+  lastName,
+  userName,
+  email,
+  phone,
+  password: hashedPassword,
+  authProviders: {
+    google: false,
+    local: true // 🔴 REQUIRED
+  }
+});
+
 
   // optional referral code
   if (referralCode) {

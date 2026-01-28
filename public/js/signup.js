@@ -1,17 +1,11 @@
 // form submit
 const form = document.getElementById("signupForm");
 
-form.addEventListener("submit", function (e) {
+form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
-    if (validateSignupForm()) {
-        
-        sendOtpAndOpenPopup();
-    }
-});
+    if (!validateSignupForm()) return;
 
-// otp send
-async function sendOtpAndOpenPopup() {
     const data = {
         firstName: document.getElementById("first-name").value.trim(),
         lastName: document.getElementById("last-name").value.trim(),
@@ -22,6 +16,7 @@ async function sendOtpAndOpenPopup() {
 
     try {
         showLoading();
+
         const res = await fetch("/send-signup-otp", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
@@ -29,19 +24,31 @@ async function sendOtpAndOpenPopup() {
         });
 
         const result = await res.json();
-        hideLoading();
 
-        if (result.success) {
-            openOtpPopup();
-        } else {
-            alert(result.message || "Failed to send OTP");
+        // ❌ Failure cases
+        if (!result.success) {
+            hideLoading();
+            alert(result.message);
+
+            if (result.message?.includes("Google")) {
+                window.location.href = "/login";
+            }
+            return;
         }
 
+        // ✅ SUCCESS
+        hideLoading();
+        openOtpPopup();
+
     } catch (error) {
+        hideLoading();
         console.error(error);
-        alert("Server error while sending OTP");
+        alert("Server error. Please try again.");
     }
-}
+});
+
+
+
 
 // otp verification
 async function verifyOtp() {

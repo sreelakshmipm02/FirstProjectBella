@@ -15,6 +15,29 @@ export const signupPage = (req, res) => {
 // send otp
 export const sendSignupOtp = async (req, res) => {
   try {
+    const { email } = req.body;
+
+    const existingUser = await User.findOne({ email });
+
+    if (existingUser) {
+
+      const isGoogleOnlyUser =
+        existingUser.authProviders?.google === true &&
+        existingUser.authProviders?.local !== true;
+
+      if (isGoogleOnlyUser) {
+        return res.json({
+          success: false,
+          message: "This email is already registered using Google. Please sign in with Google or set a password."
+        });
+      }
+
+      return res.json({
+        success: false,
+        message: "Email already registered. Please login."
+      });
+    }
+
     await sendSignupOtpService(req.body);
     res.json({ success: true, message: "OTP sent to email" });
   } catch (error) {

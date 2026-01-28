@@ -20,13 +20,15 @@ export const sendSignupOtpService = async (userData) => {
   await Otp.create({ email, otp });
 
   // store temp user
-  tempUserStore.set(email, {
-    firstName,
-    lastName,
-    email,
-    phone,
-    password
-  });
+  if (!tempUserStore.has(email)) {
+    tempUserStore.set(email, {
+      firstName,
+      lastName,
+      email,
+      phone,
+      password
+    });
+  }
 
   // send email
   await sendOtpEmail(email, otp);
@@ -48,8 +50,8 @@ export const verifySignupOtpService = async (email, otp) => {
     throw new Error("Session expired! Signup again.");
   }
   // cleanup
-    await Otp.deleteMany({ email });
-    tempUserStore.delete(email);
+  await Otp.deleteMany({ email });
+  tempUserStore.delete(email);
 
   return userData;
 };

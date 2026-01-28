@@ -25,12 +25,26 @@ export default function configurePassport() {
                         const userName = `${firstName.toLowerCase()}${randomNum}`;
 
                         user = await User.create({
+                            email,
                             firstName,
                             lastName,
                             userName,
-                            email,
-                            authProvider: "google",
+                            password: null, // IMPORTANT
+                            authProviders: {
+                                google: true,
+                                local: false
+                            }
                         });
+                    } else {
+                        // ✅ EXISTING USER → LINK GOOGLE
+                        user.authProviders = user.authProviders || {};
+                        user.authProviders.google = true;
+
+                        if (user.authProviders.local !== true) {
+                            user.authProviders.local = false;
+                        }
+
+                        await user.save();
                     }
 
                     return done(null, user);
